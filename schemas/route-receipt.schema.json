@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RouteReceipt",
+  "type": "object",
+  "required": ["schema_version", "signal_id", "source_type", "kind", "decision", "crisis_tier", "human_review_required", "export_state", "reason", "trace_id"],
+  "properties": {
+    "schema_version": {"const": "signal-router.receipt.v1"},
+    "signal_id": {"type": "string"},
+    "source_type": {"type": "string"},
+    "kind": {"enum": ["product_feedback", "sales_signal", "repeated_question", "negative_sentiment", "legal_threat", "unknown"]},
+    "decision": {"enum": ["product_or_operations", "business_intelligence_or_crm", "content_gap_brief", "human_review", "stop_processing", "triage_inbox"]},
+    "crisis_tier": {"enum": ["normal", "pause", "full_stop"]},
+    "human_review_required": {"type": "boolean"},
+    "export_state": {"type": "boolean"},
+    "reason": {"type": "string"},
+    "trace_id": {"type": ["string", "null"]}
+  }
+}

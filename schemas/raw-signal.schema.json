@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RawSignal",
+  "type": "object",
+  "required": ["signal_id", "source_type", "source_id", "occurred_at_utc", "text", "tags"],
+  "properties": {
+    "signal_id": {"type": "string"},
+    "source_type": {"type": "string"},
+    "source_id": {"type": "string"},
+    "occurred_at_utc": {"type": "string"},
+    "actor": {"type": ["string", "null"]},
+    "text": {"type": "string"},
+    "tags": {"type": "array", "items": {"type": "string"}},
+    "trace_id": {"type": ["string", "null"]}
+  }
+}

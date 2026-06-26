@@ -1,0 +1,17 @@
+[package]
+name = "signal-router"
+version = "0.1.0"
+edition = "2021"
+description = "Data-source agnostic signal classification, routing, and receipts for autonomous systems."
+license = "MIT OR Apache-2.0"
+readme = "README.md"
+keywords = ["agents", "signals", "routing", "policy", "cli"]
+categories = ["command-line-utilities", "development-tools"]
+
+[workspace]
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "1"
